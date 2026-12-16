@@ -288,7 +288,7 @@
     .cuadros {
       display: flex;
       align-items: flex-start;
-      gap: 15px;
+      gap: 0;
       margin-top: 40px;
     }
 
@@ -496,6 +496,17 @@
 
         <button
           class="tab"
+          id="tab-talleres"
+          role="tab"
+          aria-controls="talleres"
+          aria-selected="false"
+          tabindex="-1"
+        >
+          Talleres
+        </button>
+
+        <button
+          class="tab"
           id="tab-contacto"
           role="tab"
           aria-controls="contacto"
@@ -540,8 +551,7 @@
               
            <p> 
               También nos encontramos online para compartir experiencias,
-              y de vez en cuando organizamos talleres tratando aspectos
-              más avanzados.
+              y organizamos talleres tratando aspectos más avanzados.
             </p>
 
           </div>
@@ -576,30 +586,29 @@
             El Tarot tiene sus raíces en los juegos de cartas
             que se difundieron por Europa durante el siglo XV.
             Con el paso de los siglos, las imágenes de sus cartas
-            fueron adquiriendo nuevos significados simbólicos
-            y se incorporaron a distintas tradiciones de
-            interpretación y reflexión. Hoy en día, el Tarot se
-            trata desde muchas perspectivas: histórica,
-            artística, simbólica, espiritual...
+            han ido adquiriendo significados e incorporándose
+            a distintas tradiciones de interpretación y reflexión.
+            Hoy en día, el Tarot se estudia desde muchas perspectivas:
+            histórica, artística, simbólica, espiritual...
           </p>
 
           <p>
-            En El Camino de los 22 Arcanos entendemos el Tarot
-            desde una perspectiva humanista y evolutiva.
-            Para nosotras, sus símbolos son
+            En El Camino de los 22 Arcanos tratamos el Tarot
+            desde un enfoque humanista y evolutivo.
+            Entendemos sus símbolos como
             herramientas para conocerse en mayor profundidad,
             explorar preguntas y despertar la conciencia.
             Usar el Tarot significa establecer
-            relaciones dinámicas con los arcanos, que nos permiten
-            abordar nuestra psicología y nuestro desarrollo usando un
-            lenguaje más profundo que el que usamos en el día a día.
+            relaciones dinámicas con sus arcanos, que nos permiten
+            acercarnos a nuestra psicología y nuestro desarrollo mediante un
+            lenguaje más profundo que el que usamos en la vida cotidiana.
           </p>
 
            <p>
             A través del diálogo con los arcanos, buscamos
             acompañar procesos de reflexión y crecimiento
             personal, respetando la libertad, la singularidad
-            y el recorrido de cada persona.
+            y el recorrido individual de cada persona.
           </p>
 
         </div>
@@ -618,10 +627,6 @@
       >
 
         <div class="tarot-copy">
-
-          <p class="lead">
-            Un camino para armonizar tu energía.
-          </p>
 
           <p>
             Este programa está diseñado para acompañarte en un
@@ -657,22 +662,22 @@
             crecimiento personal.
           </p>
 
-          <h3>Descripción del curso</h3>
+          <h3>Próxima edición del curso</h3>
 
           <ul>
             <li>
-              <strong>Duración:</strong> del 3 de noviembre al
-              3 de diciembre de 2026.
+              <strong>Duración:</strong> del 5 de abril al
+              18 de junio de 2027.
             </li>
             <li>
-              <strong>Material:</strong> cada día por la mañana
-              recibirás el material correspondiente a un arcano. Esto
+              <strong>Material:</strong> cada semana recibirás el material
+              correspondiente a dos arcanos mayores del Tarot. Esto
               incluirá una meditación grabada, una lectura introductoria,
               ejercicios reflexivos y dinámicas de integración.
             </li>
             <li>
               <strong>Seguimiento:</strong> comunidad de WhatsApp
-              y dos encuentros online vía Zoom.
+              y tres encuentros online vía Zoom.
             </li>
             <li>
               <strong>Comunidad de apoyo:</strong> un espacio
@@ -680,8 +685,8 @@
               profundizar en cada etapa del proceso.
             </li>
             <li>
-              <strong>Tutorías en directo:</strong> dos encuentros
-              grupales online vía Zoom en los que realizaremos
+              <strong>Tutorías en directo:</strong> tres encuentros
+              grupales online en los que realizaremos
               una meditación conjunta y compartiremos nuestras
               experiencias. La asistencia es opcional, podrás seguir
               el curso aunque no puedas asistir a los encuentros. 
@@ -715,16 +720,19 @@
 
           <ul>
             <li>
-              <strong>Inicio del curso</strong>: martes 3 de noviembre.
+              <strong>Inicio del curso</strong>: lunes 5 de abril.
             </li>
             <li>
-              <strong>Primer encuentro online</strong> (opcional): martes 17 de noviembre de 18:00 a 19:30 (CET).
+              <strong>Primer encuentro online</strong> (opcional): martes 13 de abril de 18:00 a 19:30 (CET).
             </li>
             <li>
-              <strong>Segundo encuentro online</strong> (opcional): martes 1 de diciembre de 18:00 a 19:30 (CET).
+              <strong>Segundo encuentro online</strong> (opcional): martes 18 de mayo de 18:00 a 19:30 (CET).
             </li>
             <li>
-              <strong>Cierre del curso</strong>: jueves 3 de diciembre.
+              <strong>Tercer encuentro online</strong> (opcional): martes 15 de junio de 18:00 a 19:30 (CET).
+            </li>
+            <li>
+              <strong>Cierre del curso</strong>: viernes 18 de junio.
             </li>
           </ul>
 
@@ -732,7 +740,8 @@
 
           <ul>
             <li>
-              <strong>Curso completo</strong>: 100€ (50€ si repites la experiencia).
+              <strong>Curso completo</strong>: 175€ (50€ si repites la experiencia).
+              Si te inscribes con otra persona, la inversión será de 150€ cada una.
               Pago por transferencia bancaria.
             </li>
             <li>
@@ -753,6 +762,109 @@
         </div>
 
       </section>
+
+      <!-- PESTAÑA: TALLERES -->
+
+      <section
+        class="panel"
+        id="talleres"
+        role="tabpanel"
+        aria-labelledby="tab-talleres"
+        hidden
+      >
+
+        <div class="tarot-copy">
+          <p>
+            Tras recorrer el Camino de los 22 Arcanos, se abre
+            la oportunidad de utilizar el lenguaje del Tarot como
+            herramienta en procesos personales. En los talleres temáticos
+            profundizamos en la estructura interna del Tarot desde un
+            punto de vista evolutivo. Conociendo las
+            relaciones entre los Arcanos, adquirimos una visión más completa
+            e íntima de nuestra propia psicología.
+            Los talleres están dirigidos a
+            personas que ya hayan realizado el curso introductorio o que ya
+            tengan una base de conocimiento de los Arcanos mayores del Tarot,
+            e incluyen:
+            <ul>
+            <li>
+              meditación guiada,
+            </li>
+            <li>
+              presentación teórica,
+            </li>
+            <li>
+              práctica integrativa con reflexiones y ejercicios,
+            </li>
+            <li>
+              tiradas de cartas en grupo y su interpretación,
+            </li>
+            <li>
+              espacio para compartir y resolver dudas.
+            </li>
+            </ul>
+          </p>
+
+          <p>
+            El objetivo de los talleres es proporcionar una visión más
+            profunda del Tarot. Esto te permitirá
+            integrar su lenguaje simbólico en tu vida cotidiana, 
+            realizar lecturas más detalladas, y
+            desarrollar una relación más intuitiva y consciente con las cartas.
+          </p>
+
+          <h3>Taller 1. Acción y recepción en el Tarot </h3>
+          <p>
+            <strong>Próxima fecha:</strong> Domingo 24 de enero de 2027, de 18:00 a 21:00 (CET).
+            <ul>
+            <li>
+              Pares complementarios de Arcanos mayores.
+            </li>
+            <li>
+              Equilibrio y armonía en procesos personales.
+            </li>
+            <li>
+              Tiradas de cartas estructuradas.
+            </li>
+            </ul>
+          </p>
+
+          <h3>Taller 2. Tierra y cielo en el Tarot </h3>
+          <p>
+            <strong>Próxima fecha:</strong> Domingo 21 de febrero de 2027, de 18:00 a 21:00 (CET).
+            <ul>
+            <li>
+              Las dos versiones de la escalera decimal.
+            </li>
+            <li>
+              El lado material y el lado espiritual del ser.
+            </li>
+            <li>
+              Tiradas de cartas libres.
+            </li>
+            </ul>  
+          </p>
+
+          <h3>Taller 3. El Tarot en plenitud</h3>
+          <p>
+            <strong>Próxima fecha:</strong> Domingo 14 de marzo de 2027, de 18:00 a 21:00 (CET).
+            <ul>
+            <li>
+              Los Arcanos menores del Tarot.
+            </li>
+            <li>
+              Las cuatro dimensiones del ser: mente, emociones, cuerpo y alma.
+            </li>
+            <li>
+              Integrar la estructura del Tarot en las lecturas.
+            </li>
+            </ul>
+          </p>
+
+        </div>
+
+      </section>
+
 
       <!-- PESTAÑA 4: CONTACTO -->
 
@@ -801,7 +913,7 @@
             <p>
               Mi profunda inquietud me ha llevado a recorrer ámbitos más
               académicos como la formación en EMDR, técnicas psicocorporales,
-              meditación…., a enfoques menos ortodoxos como la psicología
+              meditación... a enfoques menos ortodoxos como la psicología
               esotérica.
             </p>
             <p>
@@ -824,12 +936,12 @@
               En el Tarot encontré una herramienta de profundo conocimiento
               del ser humano en su transitar por la vida. A través de su
               lenguaje simbólico ayuda a comprender lo que estamos viviendo,
-              amplia nuestra mirada e invita a participar de forma más
+              amplía nuestra mirada e invita a participar de forma más
               consciente en nuestra propia evolución.
             </p>
             <p>
               Y con el objetivo de ayudar a las personas a poder vivir
-              con mayor libertad y conciencia, creé El camino de los 22 Arcanos.
+              con mayor libertad y conciencia, creé El Camino de los 22 Arcanos.
               Lugar en el que ahora nos encontramos y al que te doy la bienvenida.
             </p>
 
@@ -850,8 +962,8 @@
           >
 
           <p>
-            Soy matemático, y desde hace diez años me dedico profesionalmente
-            a la investigación. El arte y la expresión han jugado siempre
+            Soy matemático y me dedico profesionalmente a la investigación
+            desde hace diez años. El arte y la expresión han jugado siempre
             un papel esencial en mi vida. Desde hace tiempo, desarrollar
             mi introspección me ayuda a vivir de forma más plena.
           </p>
@@ -859,15 +971,16 @@
             Siento que la experiencia humana es un fenómeno complejo, que
             abarca realidades y verdades de naturalezas muy diferentes.
             Desde mi deseo de conocer estas realidades y entender estas verdades,
-            me entusiasma conocer nuevos enfoques, perspectivas o "lenguajes",
+            me entusiasma comprender enfoques, perspectivas o "lenguajes"
             que me ayuden a apreciar la vida desde un punto de vista más amplio.
           </p>
           <p>
             Pienso que el Tarot es uno de estos lenguajes, que nos permite
-            acercarnos al desarrollo humano desde una sabiduría profunda y que 
-            no es sencilla de explicar con palabras. Mi relación con los
-            arcanos se basa más en la intuición que en la lógica, y me muestra
-            una bonita manera de recorrer el camino.
+            acercarnos al desarrollo de las personas desde una sabiduría
+            profunda y que no es sencilla de explicar con palabras.
+            Mi relación con los arcanos se basa más en la intuición
+            que en la lógica, y me muestra una bonita manera de recorrer
+            el camino.
           </p>
 
         </div>
